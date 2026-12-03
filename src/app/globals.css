@@ -1,0 +1,192 @@
+@import "@fontsource/ibm-plex-sans-arabic/400.css";
+@import "@fontsource/ibm-plex-sans-arabic/500.css";
+@import "@fontsource/ibm-plex-sans-arabic/600.css";
+@import "@fontsource/ibm-plex-sans-arabic/700.css";
+@import "@fontsource/alexandria/500.css";
+@import "@fontsource/alexandria/600.css";
+@import "@fontsource/alexandria/700.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Brand */
+  --brand-primary: #173f35;
+  --brand-secondary: #286b55;
+  --brand-gold: #b99a60;
+  --brand-gold-light: #d8c49a;
+
+  /* Light theme */
+  --bg-primary: #f2efe7;
+  --bg-secondary: #f7f6f1;
+  --bg-surface: #ffffff;
+
+  /* Text */
+  --text-primary: #252d29;
+  --text-secondary: #68716a;
+
+  /* Borders */
+  --border-color: #e5e7e1;
+
+  /* Semantic */
+  --success: #27845b;
+  --info: #3978c5;
+  --warning: #a77a32;
+  --danger: #c74747;
+
+  /* UI */
+  --button-primary: #173f35;
+  --button-primary-hover: #286b55;
+  --button-gold: #b99a60;
+  --button-gold-text: #252d29;
+  --focus-ring: #286b55;
+
+  --font-primary: "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-heading: "Alexandria", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg-primary: #14231e;
+  --bg-secondary: #101d18;
+  --bg-surface: #20352c;
+  --text-primary: #f2efe7;
+  --text-secondary: #b6c0b8;
+  --border-color: #35473d;
+  --brand-gold: #d8c49a;
+  --button-primary: #286b55;
+  --button-primary-hover: #347d64;
+  --focus-ring: #d8c49a;
+  color-scheme: dark;
+}
+
+/* بدون JavaScript: اتبع إعداد الجهاز (NFR-03) */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg-primary: #14231e;
+    --bg-secondary: #101d18;
+    --bg-surface: #20352c;
+    --text-primary: #f2efe7;
+    --text-secondary: #b6c0b8;
+    --border-color: #35473d;
+    --brand-gold: #d8c49a;
+    --button-primary: #286b55;
+    --button-primary-hover: #347d64;
+    --focus-ring: #d8c49a;
+    color-scheme: dark;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* نسختا الشعار: واحدة لكل وضع */
+.logo-for-dark {
+  display: none;
+}
+[data-theme="dark"] .logo-for-light {
+  display: none;
+}
+[data-theme="dark"] .logo-for-dark {
+  display: block;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .logo-for-light {
+    display: none;
+  }
+  :root:not([data-theme="light"]) .logo-for-dark {
+    display: block;
+  }
+}
+
+body {
+  font-family: var(--font-primary);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-primary);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* أرقام وروابط وكلمات لاتينية داخل نص عربي لا تكسر الاتجاه (NFR-08) */
+.ltr-chunk {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-page px-4 sm:px-6 lg:px-8;
+  }
+  .section-y {
+    @apply py-14 sm:py-20;
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-bg-surface p-6 shadow-sm transition;
+  }
+  .card-hover {
+    @apply hover:-translate-y-0.5 hover:border-brand-gold hover:shadow-md;
+  }
+  .btn {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-primary {
+    background: var(--button-primary);
+    color: #f2efe7;
+  }
+  .btn-primary:hover:not(:disabled) {
+    background: var(--button-primary-hover);
+  }
+  .btn-gold {
+    background: var(--button-gold);
+    color: var(--button-gold-text);
+  }
+  .btn-gold:hover:not(:disabled) {
+    background: var(--brand-gold-light);
+  }
+  .btn-outline {
+    @apply border border-line bg-transparent text-ink hover:border-brand-gold;
+  }
+  .input {
+    @apply w-full rounded-xl border border-line bg-bg-surface px-4 py-2.5 text-ink placeholder:text-ink-soft;
+  }
+  .input[aria-invalid="true"] {
+    border-color: var(--danger);
+  }
+  .badge {
+    @apply inline-flex items-center rounded-full border border-line bg-bg-secondary px-3 py-1 text-xs font-medium text-ink-soft;
+  }
+}
