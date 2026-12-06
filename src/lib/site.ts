@@ -5,7 +5,12 @@ export const company = {
   name: "Mada",
   nameAr: "مدى",
   email: "info@example.com",
-  phone: "+000 000 0000",
+  phone: "+963 998 306 757",
+  /** بصيغة دولية بدون + أو مسافات (لروابط tel: و wa.me) */
+  phoneDigits: "963998306757",
 };
 
 export const locales = ["ar", "en"] as const;
+
+export const whatsappUrl = (text?: string) =>
+  `https://wa.me/${company.phoneDigits}${text ? `?text=${encodeURIComponent(text)}` : ""}`;

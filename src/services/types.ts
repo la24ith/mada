@@ -14,17 +14,23 @@ export type Service = {
   faqs: Faq[];
 };
 
+export type ProjectCategory = "health" | "real-estate" | "e-commerce" | "admin";
+
 export type Project = {
   slug: string;
   serviceSlug: string;
+  category: ProjectCategory;
   title: L10n;
-  sector: L10n;
   summary: L10n;
-  challenge: L10n;
-  solution: L10n;
-  results: L10n[];
+  highlights: L10n[];
   tech: string[];
-  year: number;
+  architecture?: string;
+  /** رابط المستودع، إن وُجد */
+  github?: string;
+  /** شعار/أيقونة المشروع */
+  cover?: string;
+  /** صور أو فيديوهات (يُعرَف الفيديو من الامتداد) */
+  media: string[];
 };
 
 export type PostBlock =
@@ -58,7 +64,7 @@ export type Job = {
   postedAt: string;
 };
 
-export type TeamMember = { id: string; role: L10n; bio: L10n };
+export type TeamMember = { id: string; name: L10n };
 export type TimelineItem = { year: string; title: L10n; text: L10n };
 export type Testimonial = { id: string; text: L10n; author: L10n };
 

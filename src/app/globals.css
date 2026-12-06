@@ -16,6 +16,8 @@
   --brand-secondary: #286b55;
   --brand-gold: #b99a60;
   --brand-gold-light: #d8c49a;
+  /* ذهبي للنصوص الصغيرة: تباين 5.2:1 على البيج (الذهبي الأساسي 2.3:1 لا يصلح للنص) */
+  --gold-text: #7a5f28;
 
   /* Light theme */
   --bg-primary: #f2efe7;
@@ -55,6 +57,7 @@
   --text-secondary: #b6c0b8;
   --border-color: #35473d;
   --brand-gold: #d8c49a;
+  --gold-text: #d8c49a;
   --button-primary: #286b55;
   --button-primary-hover: #347d64;
   --focus-ring: #d8c49a;
@@ -71,6 +74,7 @@
     --text-secondary: #b6c0b8;
     --border-color: #35473d;
     --brand-gold: #d8c49a;
+    --gold-text: #d8c49a;
     --button-primary: #286b55;
     --button-primary-hover: #347d64;
     --focus-ring: #d8c49a;

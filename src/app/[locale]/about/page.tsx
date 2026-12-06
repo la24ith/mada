@@ -38,16 +38,19 @@ export default async function AboutPage({ params }: Props) {
         </ul>
       </Section>
       <Section title={t("teamTitle")} subtitle={t("teamNote")}>
-        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {team.map((m) => (
-            <li key={m.id} className="card text-center">
-              <span aria-hidden="true" className="mx-auto mb-3 flex h-16 w-16 items-center justify-center rounded-full bg-brand-primary font-heading text-xl text-brand-gold-light">
-                {pick(m.role, locale).slice(0, 1)}
-              </span>
-              <h3 className="text-base">{pick(m.role, locale)}</h3>
-              <p className="mt-1 text-sm text-ink-soft">{pick(m.bio, locale)}</p>
-            </li>
-          ))}
+        <ul className="grid max-w-2xl gap-5 sm:grid-cols-2">
+          {team.map((m) => {
+            const name = pick(m.name, locale);
+            const initial = name.replace(/^(المهندس|Eng\.)\s*/, "").slice(0, 1);
+            return (
+              <li key={m.id} className="card flex items-center gap-4">
+                <span aria-hidden="true" className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-brand-primary font-heading text-xl text-brand-gold-light">
+                  {initial}
+                </span>
+                <h3 className="text-lg">{name}</h3>
+              </li>
+            );
+          })}
         </ul>
       </Section>
       <Section title={t("timelineTitle")} tone="secondary">
@@ -55,7 +58,7 @@ export default async function AboutPage({ params }: Props) {
           {timeline.map((i) => (
             <li key={i.year} className="relative">
               <span aria-hidden="true" className="absolute -start-[34px] top-1.5 h-4 w-4 rounded-full border-2 border-brand-gold bg-bg-primary" />
-              <p className="font-heading text-sm font-semibold text-brand-gold">{i.year}</p>
+              <p className="font-heading text-sm font-semibold text-gold-text">{i.year}</p>
               <h3 className="text-lg">{pick(i.title, locale)}</h3>
               <p className="text-ink-soft">{pick(i.text, locale)}</p>
             </li>

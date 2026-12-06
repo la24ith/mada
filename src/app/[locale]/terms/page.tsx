@@ -22,7 +22,7 @@ export default async function LegalPage({ params }: Props) {
       <PageHeader locale={locale} title={t("title")} intro={t("updated")} />
       <Section>
         <div className="max-w-3xl space-y-8">
-          <p className="rounded-xl border border-warning bg-bg-surface p-3 text-sm text-warning">{t("draft")}</p>
+          <p className="rounded-xl border border-warning bg-bg-surface p-3 text-sm text-gold-text">{t("draft")}</p>
           {sections.map((s) => (
             <section key={s.title}><h2 className="text-xl">{s.title}</h2><p className="mt-2 text-ink-soft">{s.body}</p></section>
           ))}

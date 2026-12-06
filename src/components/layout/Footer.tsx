@@ -2,7 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { Logo } from "@/components/ui/Logo";
 import { NewsletterForm } from "@/components/forms/NewsletterForm";
-import { company } from "@/lib/site";
+import { company, whatsappUrl } from "@/lib/site";
 
 export async function Footer() {
   const t = await getTranslations("footer");
@@ -10,6 +10,7 @@ export async function Footer() {
   const nl = await getTranslations("newsletter");
   const pr = await getTranslations("privacy");
   const m = await getTranslations("meta");
+  const c = await getTranslations("contact");
   const tr = await getTranslations("terms");
   const links = [
     ["/about", "about"], ["/services", "services"], ["/projects", "projects"], ["/blog", "blog"],
@@ -36,7 +37,8 @@ export async function Footer() {
           <ul className="space-y-2 text-sm text-ink-soft">
             <li><Link href="/contact" className="hover:text-brand-secondary hover:underline">{n("contact")}</Link></li>
             <li><a href={`mailto:${company.email}`} className="ltr-chunk hover:text-brand-secondary hover:underline">{company.email}</a></li>
-            <li><span className="ltr-chunk">{company.phone}</span></li>
+            <li><a href={`tel:+${company.phoneDigits}`} className="ltr-chunk hover:text-brand-secondary hover:underline">{company.phone}</a></li>
+            <li><a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" className="hover:text-brand-secondary hover:underline">{c("whatsapp")}</a></li>
           </ul>
         </div>
         <div>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { buildMetadata } from "@/lib/seo";
-import { company } from "@/lib/site";
+import { company, whatsappUrl } from "@/lib/site";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Section } from "@/components/ui/Section";
 import { ContactForm } from "@/components/forms/ContactForm";
@@ -27,7 +27,11 @@ export default async function ContactPage({ params }: Props) {
           <aside className="card h-fit space-y-4">
             <h2 className="text-lg">{t("infoTitle")}</h2>
             <div><p className="text-sm text-ink-soft">{t("email")}</p><a href={`mailto:${company.email}`} className="ltr-chunk font-semibold hover:underline">{company.email}</a></div>
-            <div><p className="text-sm text-ink-soft">{t("phone")}</p><p className="ltr-chunk font-semibold">{company.phone}</p></div>
+            <div><p className="text-sm text-ink-soft">{t("phone")}</p><a href={`tel:+${company.phoneDigits}`} className="ltr-chunk font-semibold hover:underline">{company.phone}</a></div>
+            <div>
+              <p className="text-sm text-ink-soft">{t("whatsapp")}</p>
+              <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" className="btn mt-1 bg-[#25d366] text-white hover:bg-[#1ebe5a]">{t("whatsappCta")}</a>
+            </div>
             <div><p className="text-sm text-ink-soft">{t("hours")}</p><p className="font-semibold">{t("hoursValue")}</p></div>
           </aside>
         </div>

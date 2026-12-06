@@ -6,6 +6,7 @@ import { routing, dirOf } from "@/i18n/routing";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { CookieBanner } from "@/components/layout/CookieBanner";
+import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { ThemeScript } from "@/components/layout/ThemeScript";
 import { siteUrl } from "@/lib/site";
 import "../globals.css";
@@ -45,6 +46,7 @@ export default async function LocaleLayout({
           <Header />
           <main id="main">{children}</main>
           <Footer />
+          <WhatsAppButton />
           <CookieBanner />
         </NextIntlClientProvider>
       </body>

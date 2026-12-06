@@ -37,6 +37,7 @@ export default async function HomePage({ params }: Props) {
     logo: `${siteUrl}/logo.png`,
     description: m("description"),
     email: company.email,
+    telephone: `+${company.phoneDigits}`,
   };
 
   return (
