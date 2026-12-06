@@ -1,0 +1,288 @@
+{
+  "meta": {
+    "siteName": "Mada",
+    "tagline": "Software systems, digital solutions and AI",
+    "description": "A software company building systems, web and mobile apps, AI solutions and automation for businesses."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "projects": "Projects",
+    "blog": "Blog",
+    "careers": "Careers",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "quote": "Request a quote",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "switchLanguage": "العربية",
+    "switchLanguageLabel": "Switch to Arabic",
+    "toggleTheme": "Toggle dark mode",
+    "main": "Main navigation",
+    "breadcrumb": "Breadcrumb"
+  },
+  "common": {
+    "skip": "Skip to content",
+    "readMore": "Read more",
+    "learnMore": "Learn more",
+    "viewAll": "View all",
+    "readingTime": "{n} min read",
+    "all": "All",
+    "year": "Year",
+    "sector": "Sector",
+    "tech": "Technologies",
+    "sample": "Sample content"
+  },
+  "hero": {
+    "eyebrow": "A software startup",
+    "title": "We build the systems that move your business",
+    "subtitle": "Management systems, web and mobile apps, AI and automation, designed around the way you actually work.",
+    "ctaPrimary": "Request a quote",
+    "ctaSecondary": "Explore our services",
+    "stat1": "5",
+    "stat1Label": "Core services",
+    "stat2": "2",
+    "stat2Label": "Languages: Arabic & English",
+    "stat3": "3",
+    "stat3Label": "Platforms: web, mobile, desktop"
+  },
+  "home": {
+    "servicesTitle": "What we do",
+    "servicesSub": "End-to-end services from idea to launch and support.",
+    "projectsTitle": "Featured projects",
+    "projectsSub": "Samples of our work across different sectors.",
+    "techTitle": "Technologies we work with",
+    "techSub": "We pick the right tool for the problem, not the other way round.",
+    "testimonialsTitle": "What our clients say",
+    "postsTitle": "Latest articles",
+    "postsSub": "Practical thinking on software, AI and automation.",
+    "ctaTitle": "Have a project in mind?",
+    "ctaText": "Tell us about it and we will come back with a clear plan and an estimate of cost and time."
+  },
+  "about": {
+    "title": "About us",
+    "intro": "A small software team that believes good systems start with understanding the business before writing code.",
+    "visionTitle": "Our vision",
+    "vision": "To be the technology partner businesses in the region trust to build digital solutions that last.",
+    "missionTitle": "Our mission",
+    "mission": "To deliver clear, fast and reliable software that solves real problems at a reasonable cost.",
+    "valuesTitle": "Our values",
+    "values": [
+      {
+        "title": "Clarity",
+        "text": "We explain what we build and why, and deliver in visible phases."
+      },
+      {
+        "title": "Quality",
+        "text": "Clean code, tests and performance we measure rather than guess."
+      },
+      {
+        "title": "Commitment",
+        "text": "We respect deadlines and budgets and tell the truth early."
+      }
+    ],
+    "teamTitle": "The team",
+    "teamNote": "Team names and photos will be added when ready.",
+    "timelineTitle": "Our journey"
+  },
+  "services": {
+    "title": "Our services",
+    "intro": "Five services covering the whole digital product journey.",
+    "featuresTitle": "What you get",
+    "techTitle": "Technologies used",
+    "faqTitle": "Questions about this service",
+    "relatedProjects": "Projects in this service",
+    "ctaButton": "Request a quote for this service"
+  },
+  "projects": {
+    "title": "Our projects",
+    "intro": "Samples of our work. Client names are shown only with their consent.",
+    "filterAll": "All services",
+    "filterLabel": "Filter by service",
+    "challenge": "The challenge",
+    "solution": "The solution",
+    "results": "The results",
+    "empty": "No projects in this service yet."
+  },
+  "blog": {
+    "title": "Blog",
+    "intro": "Practical articles from our team.",
+    "searchLabel": "Search articles",
+    "searchPlaceholder": "Search for a topic...",
+    "searchButton": "Search",
+    "noResults": "No matching articles.",
+    "clear": "Clear filters",
+    "categoryLabel": "Categories",
+    "tagLabel": "Tags",
+    "categories": {
+      "ai": "Artificial intelligence",
+      "software": "Software",
+      "automation": "Automation",
+      "business": "Business"
+    },
+    "previous": "Previous",
+    "next": "Next",
+    "pageOf": "Page {page} of {pages}",
+    "pagination": "Pagination",
+    "related": "Related articles",
+    "results": "{n} results",
+    "newsletterTitle": "Subscribe to our newsletter"
+  },
+  "careers": {
+    "title": "Careers",
+    "intro": "Join a team building real products.",
+    "empty": "No open positions right now.",
+    "responsibilities": "Responsibilities",
+    "requirements": "Requirements",
+    "applyTitle": "Apply for this role",
+    "applyNote": "Share a link to your CV (Google Drive or similar). File upload will be added in a later phase.",
+    "posted": "Posted on"
+  },
+  "contact": {
+    "title": "Contact us",
+    "intro": "Write to us and we will reply within working days.",
+    "infoTitle": "Contact details",
+    "email": "Email",
+    "phone": "Phone",
+    "hours": "Working hours",
+    "hoursValue": "Sunday to Thursday, 9am–5pm"
+  },
+  "quote": {
+    "title": "Request a quote",
+    "intro": "Tell us about your project and we will prepare a clear estimate."
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "intro": "Quick answers to what we are asked most."
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "updated": "Last updated: 24 November 2026",
+    "draft": "Initial draft: to be reviewed legally before publishing.",
+    "sections": [
+      {
+        "title": "Data we collect",
+        "body": "We only collect what you send through our forms: name, email, phone, your message and job application details."
+      },
+      {
+        "title": "How we use it",
+        "body": "We use your data to answer your request, assess a job application or send our newsletter if you subscribe. We do not sell your data."
+      },
+      {
+        "title": "Cookies",
+        "body": "We do not load analytics tools until you consent through the cookie banner."
+      },
+      {
+        "title": "Retention and deletion",
+        "body": "We keep data for as long as needed for its purpose, and you can ask us to delete it."
+      },
+      {
+        "title": "Contact",
+        "body": "For any privacy question, write to us through the contact page."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of use",
+    "updated": "Last updated: 24 November 2026",
+    "draft": "Initial draft: to be reviewed legally before publishing.",
+    "sections": [
+      {
+        "title": "Acceptance",
+        "body": "By using this website you agree to these terms."
+      },
+      {
+        "title": "Content",
+        "body": "Website content introduces our services and is not a binding offer. Prices and timelines are set in written proposals."
+      },
+      {
+        "title": "Intellectual property",
+        "body": "Logos, text and designs belong to the company and may not be copied without permission."
+      },
+      {
+        "title": "Limitation of liability",
+        "body": "We work to keep information accurate and are not liable for decisions made on it alone."
+      },
+      {
+        "title": "Changes",
+        "body": "We may update these terms from time to time; updates apply from their publication date."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The link may have changed or the page was removed.",
+    "home": "Back to home"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "text": "We are sorry. Try again or go back home.",
+    "retry": "Try again"
+  },
+  "forms": {
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "phoneOptional": "Phone (optional)",
+    "subject": "Subject",
+    "message": "Message",
+    "company": "Company (optional)",
+    "service": "Service type",
+    "budget": "Approximate budget",
+    "description": "Project description",
+    "portfolioUrl": "Portfolio link (optional)",
+    "cvUrl": "CV link",
+    "choose": "Choose...",
+    "submit": "Send",
+    "sending": "Sending...",
+    "success": "Received successfully. We will be in touch soon.",
+    "failure": "Could not send. Please try again shortly.",
+    "rateLimited": "Too many attempts. Wait a minute and try again.",
+    "captchaFailed": "Human verification failed. Please try again.",
+    "characters": "{n} / {max}",
+    "required_hint": "All fields are required unless marked optional.",
+    "errors": {
+      "required": "This field is required",
+      "min2": "Enter at least 2 characters",
+      "min3": "Enter at least 3 characters",
+      "min10": "Enter at least 10 characters",
+      "min20": "Enter at least 20 characters",
+      "email": "Enter a valid email address",
+      "phone": "Enter a valid phone number",
+      "url": "Enter a valid link starting with https://",
+      "max": "Text is too long",
+      "max1000": "Maximum 1000 characters",
+      "max2000": "Maximum 2000 characters"
+    },
+    "budgets": {
+      "lt5k": "Under $5,000",
+      "5k-15k": "$5,000 – $15,000",
+      "15k-50k": "$15,000 – $50,000",
+      "gt50k": "Over $50,000",
+      "unsure": "Not sure yet"
+    },
+    "serviceOther": "Other"
+  },
+  "newsletter": {
+    "title": "Newsletter",
+    "text": "Practical articles and ideas in your inbox, no spam.",
+    "placeholder": "Your email",
+    "button": "Subscribe",
+    "success": "Subscribed. Thank you."
+  },
+  "footer": {
+    "about": "A software company specialising in systems, digital solutions and AI.",
+    "links": "Links",
+    "legal": "Legal",
+    "contact": "Contact",
+    "rights": "All rights reserved."
+  },
+  "cookies": {
+    "text": "We use cookies to improve the site. We will not load analytics tools without your consent.",
+    "accept": "Accept",
+    "decline": "Decline",
+    "policy": "Privacy policy",
+    "label": "Cookie consent"
+  }
+}

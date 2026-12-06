@@ -1,0 +1,28 @@
+services:
+  web:
+    build:
+      context: .
+      args:
+        NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+        NEXT_PUBLIC_TURNSTILE_SITE_KEY: ${NEXT_PUBLIC_TURNSTILE_SITE_KEY:-}
+    image: mada-web:latest
+    container_name: mada-web
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      DATA_SOURCE: ${DATA_SOURCE:-local}
+      API_BASE_URL: ${API_BASE_URL:-}
+      TURNSTILE_SECRET_KEY: ${TURNSTILE_SECRET_KEY:-}
+
+  # Nginx أمام التطبيق (SRS 2.1). يعمل فقط مع:  docker compose --profile proxy up --build
+  nginx:
+    image: nginx:1.27-alpine
+    profiles: ["proxy"]
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - web
